@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098271806878",
+    "project_id": "chineghor",
+    "storage_bucket": "chineghor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098271806878:android:73c315f4438732847ef28f",
+        "android_client_info": {
+          "package_name": "com.example.online_movie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-YP-rtIx8oO_4FdhU3EKD11KLVL7Ezsw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
