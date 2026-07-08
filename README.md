@@ -12,6 +12,7 @@
 - 🎟️ QR Code based Digital Tickets
 - 📈 Admin Dashboard with Sales Analytics
 - 💰 Smart Cancellation & Refund System
+- 💳 Integrated bKash Test API for Payment Simulation
 
 ---
 
